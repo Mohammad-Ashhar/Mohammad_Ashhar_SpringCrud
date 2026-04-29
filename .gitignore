@@ -1,0 +1,51 @@
+# Maven
+target/
+*.jar
+*.war
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+*.iml
+*.iws
+*.ipr
+
+# OS
+.DS_Store
+Thumbs.db
+*.log
+.env
+.env.local
+
+# Node (if used for frontend build tools)
+node_modules/
+npm-debug.log
+
+# Database
+*.sql.bak
+*.dump
+
+# Build outputs
+build/
+dist/
+out/
+
+# IDE specific
+.project
+.classpath
+.c9/
+*.launch
+.settings/
+
+# Temporary files
+*.tmp
+*.temp
+*_backup
